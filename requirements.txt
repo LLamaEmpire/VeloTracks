@@ -1,0 +1,6 @@
+# Core dependencies
+# Add your dependencies here as needed
+
+# Development dependencies
+pytest>=7.0.0
+python-dotenv>=1.0.0
